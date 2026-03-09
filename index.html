@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Exclusive Barber Shop – La barbería premium de Valledupar. Cortes de precisión, tratamientos de lujo y una experiencia única para el caballero moderno. Reserva tu cita hoy." />
+  <meta name="keywords" content="barbería Valledupar, corte de cabello Valledupar, barber shop Colombia, barbería premium, afeitado clásico Valledupar" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Exclusive Barber Shop | Barbería Premium en Valledupar" />
+  <meta property="og:description" content="Donde el arte del grooming se encuentra con la elegancia. La barbería más exclusiva de Valledupar." />
+  <meta property="og:type" content="website" />
+  <title>Exclusive Barber Shop | Barbería Premium en Valledupar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Navegación principal">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Exclusive Barber Shop">
+        <span class="nav-logo-top">EXCLUSIVE</span>
+        <span class="nav-logo-bottom">Barber Shop · Valledupar</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#services">Servicios</a></li>
+        <li><a href="#gallery">Galería</a></li>
+        <li><a href="#testimonials">Opiniones</a></li>
+        <li><a href="#location">Ubicación</a></li>
+      </ul>
+      <a href="#booking" class="btn-primary nav-cta" aria-label="Reservar cita">
+        Reservar Cita
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menú de navegación móvil">
+  <a href="#about" class="mobile-link">Nosotros</a>
+  <a href="#services" class="mobile-link">Servicios</a>
+  <a href="#gallery" class="mobile-link">Galería</a>
+  <a href="#testimonials" class="mobile-link">Opiniones</a>
+  <a href="#location" class="mobile-link">Ubicación</a>
+  <a href="#booking" class="btn-primary mobile-link" style="font-size:11px;">Reservar Cita</a>
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero" aria-label="Sección principal">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-noise"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        <span>Barbería Premium · Est. 2015 · Valledupar</span>
+      </div>
+      <h1 class="hero-title">
+        El arte del<br>
+        <em>caballero moderno</em>
+      </h1>
+      <p class="hero-desc">
+        Donde la tradición del barbero clásico se encuentra con la precisión contemporánea. Cada visita es una experiencia diseñada para el hombre que valora lo mejor.
+      </p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary" aria-label="Reservar tu cita ahora">
+          Reservar Ahora
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" class="btn-outline" aria-label="Ver servicios">
+          Ver Servicios
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-stats" aria-label="Estadísticas de la barbería">
+    <div class="hero-stat">
+      <span class="hero-stat-num" data-count="8">0</span>
+      <span class="hero-stat-label">Años de Experiencia</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num" data-count="5000">0</span>
+      <span class="hero-stat-label">Clientes Satisfechos</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num" data-count="12">0</span>
+      <span class="hero-stat-label">Maestros Barberos</span>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack">
+    <!-- duplicated for seamless loop -->
+    <div class="ticker-item">Corte Clásico <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Afeitado con Navaja <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Tratamiento de Barba <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Hidratación Facial <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Degradado Premium <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Cejas Perfectas <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Color & Mechas <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Experiencia VIP <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Corte Clásico <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Afeitado con Navaja <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Tratamiento de Barba <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Hidratación Facial <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Degradado Premium <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Cejas Perfectas <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Color & Mechas <span class="ticker-sep"></span></div>
+    <div class="ticker-item">Experiencia VIP <span class="ticker-sep"></span></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap hidden">
+        <img
+          src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=700&q=80"
+          alt="Interior de Exclusive Barber Shop Valledupar – ambiente elegante y profesional"
+          class="about-img"
+          loading="lazy"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&q=80"
+          alt="Barbero experto aplicando técnica de afeitado clásico con navaja"
+          class="about-img-accent"
+          loading="lazy"
+        />
+        <div class="about-badge" aria-label="8 años de experiencia">
+          <span class="about-badge-num">8+</span>
+          <span class="about-badge-text">Años de<br>Arte</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="ornament hidden">
+          <span></span>
+          <em>Nuestra Historia</em>
+          <span></span>
+        </div>
+        <h2 class="section-title hidden" id="about-title">
+          Donde cada corte<br>es una <strong>obra de arte</strong>
+        </h2>
+        <p class="section-sub hidden">
+          Fundada en 2015 en el corazón de Valledupar, Exclusive Barber Shop nació con una visión clara: elevar el estándar del cuidado masculino en el Caribe colombiano. No somos solo una barbería — somos un santuario del caballero moderno.
+        </p>
+        <p class="section-sub hidden delay-1" style="margin-top: 20px;">
+          Nuestros maestros barberos combinan décadas de tradición con las técnicas más avanzadas del grooming contemporáneo, creando experiencias únicas para cada cliente.
+        </p>
+        <div class="about-pillars">
+          <div class="pillar hidden delay-2">
+            <div class="pillar-icon">✦</div>
+            <div class="pillar-title">Precisión</div>
+            <p class="pillar-text">Cada línea, cada contorno ejecutado con perfección milimétrica.</p>
+          </div>
+          <div class="pillar hidden delay-3">
+            <div class="pillar-icon">◈</div>
+            <div class="pillar-title">Exclusividad</div>
+            <p class="pillar-text">Productos premium importados para tratamientos de primer nivel.</p>
+          </div>
+          <div class="pillar hidden delay-4">
+            <div class="pillar-icon">◆</div>
+            <div class="pillar-title">Tradición</div>
+            <p class="pillar-text">El arte clásico del barbero elevado a la máxima expresión.</p>
+          </div>
+          <div class="pillar hidden delay-5">
+            <div class="pillar-icon">◉</div>
+            <div class="pillar-title">Experiencia</div>
+            <p class="pillar-text">Ambiente cuidado para que cada visita sea un ritual de lujo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+<section id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <div class="ornament hidden">
+          <span></span><em>Nuestros Servicios</em><span></span>
+        </div>
+        <h2 class="section-title hidden" id="services-title">
+          El menú del<br><strong>caballero</strong>
+        </h2>
+      </div>
+      <a href="#booking" class="btn-outline hidden">
+        Ver Todos
+        <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="services-grid">
+
+      <article class="service-card hidden" aria-label="Servicio: Corte Clásico">
+        <span class="service-num" aria-hidden="true">01</span>
+        <div class="service-icon" aria-hidden="true">✂</div>
+        <h3 class="service-name">Corte Clásico</h3>
+        <p class="service-desc">El corte definitivo para el hombre que valora la elegancia atemporal. Incluye lavado, corte de precisión y acabado profesional con productos de primera línea.</p>
+        <div class="service-price">$35.000 <span>COP</span></div>
+        <a href="#booking" class="service-link" aria-label="Reservar corte clásico">
+          Reservar
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card hidden delay-1" aria-label="Servicio: Degradado Premium">
+        <span class="service-num" aria-hidden="true">02</span>
+        <div class="service-icon" aria-hidden="true">⟡</div>
+        <h3 class="service-name">Degradado Premium</h3>
+        <p class="service-desc">Técnica de fade perfecta que define cada contorno. Desde skin fade hasta high fade, ejecutado con maestría y herramientas profesionales de alta gama.</p>
+        <div class="service-price">$45.000 <span>COP</span></div>
+        <a href="#booking" class="service-link" aria-label="Reservar degradado premium">
+          Reservar
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card hidden delay-2" aria-label="Servicio: Afeitado con Navaja">
+        <span class="service-num" aria-hidden="true">03</span>
+        <div class="service-icon" aria-hidden="true">◈</div>
+        <h3 class="service-name">Afeitado con Navaja</h3>
+        <p class="service-desc">La experiencia definitiva del caballero clásico. Toalla caliente, espuma artesanal, navaja de filo perfecto y bálsamo hidratante post-afeitado.</p>
+        <div class="service-price">$40.000 <span>COP</span></div>
+        <a href="#booking" class="service-link" aria-label="Reservar afeitado con navaja">
+          Reservar
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card hidden delay-1" aria-label="Servicio: Diseño de Barba">
+        <span class="service-num" aria-hidden="true">04</span>
+        <div class="service-icon" aria-hidden="true">⬡</div>
+        <h3 class="service-name">Diseño de Barba</h3>
+        <p class="service-desc">Perfilado y diseño personalizado de barba según la morfología de tu rostro. Incluye tratamiento hidratante con aceites naturales premium y cera de acabado.</p>
+        <div class="service-price">$30.000 <span>COP</span></div>
+        <a href="#booking" class="service-link" aria-label="Reservar diseño de barba">
+          Reservar
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card hidden delay-2" aria-label="Servicio: Tratamiento Facial">
+        <span class="service-num" aria-hidden="true">05</span>
+        <div class="service-icon" aria-hidden="true">◉</div>
+        <h3 class="service-name">Tratamiento Facial</h3>
+        <p class="service-desc">Hidratación profunda y limpieza facial diseñada para la piel masculina. Mascarilla carbón activo, exfoliación y sérum regenerador con colágeno marino.</p>
+        <div class="service-price">$55.000 <span>COP</span></div>
+        <a href="#booking" class="service-link" aria-label="Reservar tratamiento facial">
+          Reservar
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </article>
+
+      <article class="service-card hidden delay-3" aria-label="Servicio: Experiencia VIP">
+        <span class="service-num" aria-hidden="true">06</span>
+        <div class="service-icon" aria-hidden="true">✦</div>
+        <h3 class="service-name">Experiencia VIP</h3>
+        <p class="service-desc">El paquete completo del caballero: corte + barba + afeitado + tratamiento facial + masaje en cuero cabelludo. Una experiencia de bienestar de lujo total.</p>
+        <div class="service-price">$120.000 <span>COP</span></div>
+        <a href="#booking" class="service-link" aria-label="Reservar experiencia VIP">
+          Reservar
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE STRIP -->
+<div class="experience-strip" aria-label="Métricas de la barbería">
+  <div class="container">
+    <div class="experience-inner">
+      <div class="exp-item">
+        <div class="exp-num" data-count="8">0</div>
+        <div class="exp-label">Años de Experiencia</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-num" data-count="5000">0+</div>
+        <div class="exp-label">Clientes Satisfechos</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-num" data-count="12">0</div>
+        <div class="exp-label">Maestros Barberos</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-num" data-count="98">0%</div>
+        <div class="exp-label">Clientes que Regresan</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     GALLERY
+══════════════════════════════════════ -->
+<section id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="gallery-header">
+      <div class="ornament hidden">
+        <span></span><em>Nuestro Trabajo</em><span></span>
+      </div>
+      <h2 class="section-title hidden" id="gallery-title">
+        El arte habla<br>por <strong>sí mismo</strong>
+      </h2>
+    </div>
+  </div>
+  <div class="container" style="max-width: 100%; padding: 0 40px;">
+    <div class="gallery-grid">
+      <div class="gallery-item gi-1 hidden">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80" alt="Corte de cabello clásico con degradado en Exclusive Barber Shop Valledupar" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-tag">Corte Clásico</span></div>
+      </div>
+      <div class="gallery-item gi-2 hidden delay-1">
+        <img src="https://images.unsplash.com/photo-1553521041-010e7b53b207?w=600&q=80" alt="Diseño y perfilado de barba profesional" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-tag">Diseño de Barba</span></div>
+      </div>
+      <div class="gallery-item gi-3 hidden delay-2">
+        <img src="https://images.unsplash.com/photo-1621607512214-68297480165e?w=700&q=80" alt="Interior del salón de barbería exclusiva" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-tag">Nuestro Espacio</span></div>
+      </div>
+      <div class="gallery-item gi-4 hidden delay-1">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80" alt="Afeitado clásico con navaja artesanal" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-tag">Afeitado Navaja</span></div>
+      </div>
+      <div class="gallery-item gi-5 hidden delay-2">
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=900&q=80" alt="Barbero profesional realizando un fade perfecto" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-tag">Fade Premium</span></div>
+      </div>
+      <div class="gallery-item gi-6 hidden delay-3">
+        <img src="https://images.unsplash.com/photo-1504703395950-b89145a5425b?w=600&q=80" alt="Tratamiento facial masculino con productos premium" loading="lazy" />
+        <div class="gallery-item-overlay"><span class="gallery-tag">Tratamiento Facial</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BENEFITS
+══════════════════════════════════════ -->
+<section id="benefits" aria-labelledby="benefits-title">
+  <div class="benefits-bg-text" aria-hidden="true">EXC</div>
+  <div class="container">
+    <div class="benefits-layout">
+      <div class="benefits-image hidden">
+        <img
+          src="https://images.unsplash.com/photo-1582095133179-bfd08e2fb6b8?w=700&q=80"
+          alt="Maestro barbero de Exclusive Barber Shop realizando un corte de precisión"
+          class="benefits-img"
+          loading="lazy"
+        />
+        <div class="benefits-img-label">
+          <p>"No cortamos cabello. <br>Esculpimos caballeros."</p>
+        </div>
+      </div>
+      <div>
+        <div class="ornament hidden">
+          <span></span><em>¿Por qué Elegirnos?</em><span></span>
+        </div>
+        <h2 class="section-title hidden" id="benefits-title">
+          La diferencia<br>que <strong>se siente</strong>
+        </h2>
+        <div class="benefits-list">
+          <div class="benefit-row hidden">
+            <span class="benefit-n">01</span>
+            <div class="benefit-body">
+              <h3 class="benefit-title">Maestros Certificados Internacionalmente</h3>
+              <p class="benefit-desc">Nuestro equipo está formado en las escuelas más prestigiosas de España, EE.UU. y Colombia. Cada barbero domina técnicas clásicas y contemporáneas a nivel profesional.</p>
+            </div>
+          </div>
+          <div class="benefit-row hidden delay-1">
+            <span class="benefit-n">02</span>
+            <div class="benefit-body">
+              <h3 class="benefit-title">Productos Premium Importados</h3>
+              <p class="benefit-desc">Utilizamos exclusivamente productos de marcas como American Crew, Baxter of California y Uppercut Deluxe. Nada en tu cabello que no sea lo mejor.</p>
+            </div>
+          </div>
+          <div class="benefit-row hidden delay-2">
+            <span class="benefit-n">03</span>
+            <div class="benefit-body">
+              <h3 class="benefit-title">Ambiente de Lujo y Confort</h3>
+              <p class="benefit-desc">Sillones de cuero italiano, música curada, whisky de cortesía y un ambiente diseñado para que cada visita sea un momento de desconexión total.</p>
+            </div>
+          </div>
+          <div class="benefit-row hidden delay-3">
+            <span class="benefit-n">04</span>
+            <div class="benefit-body">
+              <h3 class="benefit-title">Consultoría Personalizada de Imagen</h3>
+              <p class="benefit-desc">Antes de cada corte, tu barbero analiza la morfología de tu rostro y tipo de cabello para recomendarte el estilo que mejor se adapta a ti.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════ -->
+<section id="testimonials" aria-labelledby="testi-title">
+  <div class="container">
+    <div class="testi-header">
+      <div class="ornament hidden">
+        <span></span><em>Lo que dicen nuestros clientes</em><span></span>
+      </div>
+      <h2 class="section-title hidden" id="testi-title">
+        La opinión de quienes<br><strong>ya lo vivieron</strong>
+      </h2>
+    </div>
+  </div>
+  <div class="testi-track-wrap">
+    <div class="testi-track" aria-label="Testimonios de clientes">
+
+      <article class="testi-card">
+        <div class="testi-stars" aria-label="5 estrellas">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <p class="testi-text">"La mejor barbería de Valledupar sin lugar a dudas. El nivel de detalle en el corte y el trato al cliente son incomparables. Llevo 3 años siendo cliente y nunca me han decepcionado."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="Foto de perfil de Carlos Mendoza" class="testi-avatar" loading="lazy" />
+          <div>
+            <div class="testi-name">Carlos Mendoza</div>
+            <div class="testi-role">Empresario · Cliente VIP</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-stars" aria-label="5 estrellas">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <p class="testi-text">"Vine por recomendación de un amigo y quedé absolutamente impresionado. El afeitado con navaja fue una experiencia completamente nueva. El ambiente es de primer mundo."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Foto de perfil de Andrés Torres" class="testi-avatar" loading="lazy" />
+          <div>
+            <div class="testi-name">Andrés Torres</div>
+            <div class="testi-role">Arquitecto · Cliente Regular</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-stars" aria-label="5 estrellas">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <p class="testi-text">"El paquete VIP es de otro nivel. Corte, barba, facial y masaje en cuero cabelludo... salí sintiéndome una persona completamente diferente. El mejor regalo que me pude dar."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Foto de perfil de Ricardo Palomino" class="testi-avatar" loading="lazy" />
+          <div>
+            <div class="testi-name">Ricardo Palomino</div>
+            <div class="testi-role">Médico · Cliente Premium</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-stars" aria-label="5 estrellas">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <p class="testi-text">"Nunca pensé que ir a la barbería podría ser una experiencia tan completa. El barbero entendió exactamente lo que quería y lo ejecutó a la perfección. 100% recomendado."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Foto de perfil de Miguel Ángel Suárez" class="testi-avatar" loading="lazy" />
+          <div>
+            <div class="testi-name">Miguel Ángel Suárez</div>
+            <div class="testi-role">Abogado · Nuevo Cliente</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-stars" aria-label="5 estrellas">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </div>
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <p class="testi-text">"La atención es personalizada desde que llegas. Te ofrecen algo de tomar, el ambiente es perfecto y el resultado del corte supera siempre mis expectativas. No voy a ningún otro lugar."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&q=80" alt="Foto de perfil de Sebastián García" class="testi-avatar" loading="lazy" />
+          <div>
+            <div class="testi-name">Sebastián García</div>
+            <div class="testi-role">Ejecutivo · Cliente Fiel</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Duplicate for loop -->
+      <article class="testi-card" aria-hidden="true">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">"La mejor barbería de Valledupar sin lugar a dudas. El nivel de detalle en el corte y el trato al cliente son incomparables. Llevo 3 años siendo cliente y nunca me han decepcionado."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="" class="testi-avatar" loading="lazy" />
+          <div><div class="testi-name">Carlos Mendoza</div><div class="testi-role">Empresario · Cliente VIP</div></div>
+        </div>
+      </article>
+      <article class="testi-card" aria-hidden="true">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">"Vine por recomendación de un amigo y quedé absolutamente impresionado. El afeitado con navaja fue una experiencia completamente nueva. El ambiente es de primer mundo."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="" class="testi-avatar" loading="lazy" />
+          <div><div class="testi-name">Andrés Torres</div><div class="testi-role">Arquitecto · Cliente Regular</div></div>
+        </div>
+      </article>
+      <article class="testi-card" aria-hidden="true">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">"El paquete VIP es de otro nivel. Corte, barba, facial y masaje en cuero cabelludo... salí sintiéndome una persona completamente diferente. El mejor regalo que me pude dar."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="" class="testi-avatar" loading="lazy" />
+          <div><div class="testi-name">Ricardo Palomino</div><div class="testi-role">Médico · Cliente Premium</div></div>
+        </div>
+      </article>
+      <article class="testi-card" aria-hidden="true">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">"Nunca pensé que ir a la barbería podría ser una experiencia tan completa. El barbero entendió exactamente lo que quería y lo ejecutó a la perfección. 100% recomendado."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="" class="testi-avatar" loading="lazy" />
+          <div><div class="testi-name">Miguel Ángel Suárez</div><div class="testi-role">Abogado · Nuevo Cliente</div></div>
+        </div>
+      </article>
+      <article class="testi-card" aria-hidden="true">
+        <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">"La atención es personalizada desde que llegas. Te ofrecen algo de tomar, el ambiente es perfecto y el resultado del corte supera siempre mis expectativas. No voy a ningún otro lugar."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&q=80" alt="" class="testi-avatar" loading="lazy" />
+          <div><div class="testi-name">Sebastián García</div><div class="testi-role">Ejecutivo · Cliente Fiel</div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BOOKING CTA
+══════════════════════════════════════ -->
+<section id="booking" aria-labelledby="booking-title">
+  <div class="booking-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="booking-content">
+      <div class="booking-ornament hidden" aria-hidden="true">
+        <div class="booking-ornament-line"></div>
+        <span class="booking-ornament-icon">✦</span>
+        <div class="booking-ornament-line"></div>
+      </div>
+      <h2 class="booking-title hidden" id="booking-title">
+        Tu mejor versión<br><em>te está esperando</em>
+      </h2>
+      <p class="booking-desc hidden delay-1">
+        Reserva tu cita en menos de 60 segundos. Elige tu barbero preferido, el horario que más te convenga y llega listo para vivir la experiencia Exclusive.
+      </p>
+      <div class="booking-actions hidden delay-2">
+        <a href="https://wa.me/573027128559?text=Hola,%20quiero%20reservar%20una%20cita%20en%20Exclusive%20Barber%20Shop" class="btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Reservar cita por WhatsApp">
+          Reservar por WhatsApp
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="tel:+573000000000" class="btn-outline" aria-label="Llamar para reservar cita">
+          Llamar Ahora
+        </a>
+      </div>
+      <div class="booking-contact hidden delay-3">
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">📍</div>
+          <div class="contact-text">
+            <div class="contact-label">Dirección</div>
+            <div class="contact-value">Calle 16 #9-45, Valledupar</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div class="contact-text">
+            <div class="contact-label">Teléfono</div>
+            <div class="contact-value">+57 302 7128559</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon" aria-hidden="true">⏰</div>
+          <div class="contact-text">
+            <div class="contact-label">Horario Hoy</div>
+            <div class="contact-value">9:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     LOCATION
+══════════════════════════════════════ -->
+<section id="location" aria-labelledby="location-title">
+  <div class="container" style="margin-bottom: 60px;">
+    <div class="ornament hidden">
+      <span></span><em>Encuéntranos</em><span></span>
+    </div>
+    <h2 class="section-title hidden" id="location-title">
+      Visítanos en el<br><strong>corazón de Valledupar</strong>
+    </h2>
+  </div>
+  <div class="location-grid">
+    <div class="location-info hidden">
+      <div class="ornament" style="margin-bottom: 32px;">
+        <span></span><em>Horario de Atención</em><span></span>
+      </div>
+      <div class="hours-grid" role="list" aria-label="Horario de atención">
+        <div class="hour-row" role="listitem">
+          <span class="hour-day">Lunes – Viernes</span>
+          <span class="hour-time">9:00 AM – 8:00 PM</span>
+        </div>
+        <div class="hour-row" role="listitem">
+          <span class="hour-today">Sábado <span class="hour-badge">Hoy</span></span>
+          <span class="hour-time" style="color: var(--gold);">9:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hour-row" role="listitem">
+          <span class="hour-day">Domingo</span>
+          <span class="hour-time">10:00 AM – 5:00 PM</span>
+        </div>
+      </div>
+      <div style="margin-top: 48px;">
+        <div class="ornament" style="margin-bottom: 24px;">
+          <span></span><em>Contacto</em><span></span>
+        </div>
+        <p style="font-size: 0.875rem; color: var(--white-60); line-height: 2;">
+          Calle 16 #9-45, Centro<br>
+          Valledupar, Cesar, Colombia<br><br>
+          <a href="tel:+573000000000" style="color: var(--gold); text-decoration: none;">+57 300 000 0000</a><br>
+          <a href="mailto:info@exclusivebarbershop.co" style="color: var(--gold); text-decoration: none;">info@exclusivebarbershop.co</a>
+        </p>
+      </div>
+    </div>
+    <div class="location-map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31559.84698065614!2d-73.24918!3d10.47742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef5d6a43fc44f57%3A0x8cdec2a9e6be7b39!2sValledupar%2C%20Cesar!5e0!3m2!1ses!2sco!4v1234567890"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Mapa de ubicación de Exclusive Barber Shop en Valledupar, Cesar, Colombia"
+        aria-label="Mapa de ubicación"
+      ></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">EXCLUSIVE</div>
+        <div class="footer-logo-sub">Barber Shop · Est. 2015</div>
+        <p class="footer-desc">
+          La barbería premium de Valledupar. Donde el arte del grooming masculino se encuentra con la elegancia y la precisión de primer nivel.
+        </p>
+        <div class="footer-social" aria-label="Redes sociales">
+          <a href="#" class="social-btn" aria-label="Instagram de Exclusive Barber Shop">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook de Exclusive Barber Shop">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/573027128559" class="social-btn" aria-label="WhatsApp de Exclusive Barber Shop">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="TikTok de Exclusive Barber Shop">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.5a8.16 8.16 0 004.77 1.52V7.57a4.85 4.85 0 01-1-.88z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Servicios</h3>
+        <ul class="footer-links">
+          <li><a href="#services">Corte Clásico</a></li>
+          <li><a href="#services">Degradado Premium</a></li>
+          <li><a href="#services">Afeitado con Navaja</a></li>
+          <li><a href="#services">Diseño de Barba</a></li>
+          <li><a href="#services">Tratamiento Facial</a></li>
+          <li><a href="#services">Experiencia VIP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Empresa</h3>
+        <ul class="footer-links">
+          <li><a href="#about">Nuestra Historia</a></li>
+          <li><a href="#gallery">Galería</a></li>
+          <li><a href="#testimonials">Testimonios</a></li>
+          <li><a href="#location">Ubicación</a></li>
+          <li><a href="#booking">Reservar Cita</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-title">Contacto</h3>
+        <ul class="footer-links" style="gap: 16px;">
+          <li style="color: var(--white-60); font-size: 0.875rem; line-height: 1.7;">
+            Calle 16 #9-45, Centro<br>
+            Valledupar, Cesar<br>Colombia
+          </li>
+          <li><a href="tel:+573027128559">+57 302 7128559</a></li>
+          <li><a href="mailto:info@exclusivebarbershop.co">info@exclusivebarbershop.co</a></li>
+          <li style="color: var(--white-60); font-size: 0.875rem;">Lun–Vie: 9am – 8pm<br>Sáb: 9am – 9pm · Dom: 10am – 5pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Exclusive Barber Shop. Todos los derechos reservados. Valledupar, Colombia.</p>
+      <nav class="footer-legal" aria-label="Enlaces legales">
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Términos de Uso</a>
+        <a href="#">Cookies</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
